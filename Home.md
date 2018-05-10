@@ -14,6 +14,25 @@ What we will be doing is to use the advanced templating capabilities in GO to cr
 
 ### Polymer dependencies.
 [Node.JS](https://nodejs.org/en/download/)
+```
+node --version
+```
+
+Update npn
+```
+npm install npm@latest -g
+```
+
+Ensure that Git is installed.
+```
+git --version
+```
+If it isn't, you can find it on the [Git downloads page](https://git-scm.com/downloads).
+
+Install the latest version of Bower.
+```
+npm install -g bower
+```
 
 ### Remove old Polymer, install new Polymer.
 [Polymer 3.0 Tools Update](https://www.polymer-project.org/blog/2018-04-12-polymer-3-tools-update.html)
@@ -40,4 +59,8 @@ You should now be able to browse your custom domain securely and see **Hello Wor
 ### Clone repository
 You will now need to clone the repository as a GO project in your **%gopath%/src** path. I cloned mine in **go/src/davsk.net** resulting in a **go/src/davsk.net/website/** directory.
 
-
+### Init Polymer
+In your project directory, you will now init Polymer.
+```
+polymer init
+```

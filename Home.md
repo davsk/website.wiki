@@ -26,3 +26,15 @@ npm install -g polymer-cli@next
 * Create a /docs/CNAME file containing your custom domain.
 
 [Configuring a publishing source for GitHub Pages](https://help.github.com/articles/configuring-a-publishing-source-for-github-pages/)
+You can now go to your project settings tab and go to GitHub pages and select /docs, enter your custom domain, do not enforce https.
+
+### Configure Cloudflare to enforce https
+[www.cloudflare.com](https://www.cloudflare.com)
+Once every thing is set up properly and propagated, you can go back to GitHub settings and enforce https.
+
+You should now be able to browse your custom domain securely and see **Hello World!**
+
+### Clone repository
+You will now need to clone the repository as a GO project in your **%gopath%/src** path. I cloned mine in **go/src/davsk.net** resulting in a **go/src/davsk.net/website/** directory.
+
+

@@ -64,3 +64,4 @@ In your project directory, you will now init Polymer.
 ```
 polymer init
 ```
+Select the starting template. For this project, I am using Starter-Kit.

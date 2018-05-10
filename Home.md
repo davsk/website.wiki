@@ -12,6 +12,9 @@ What we will be doing is to use the advanced templating capabilities in GO to cr
 ### Install GO
 [Getting Started with The Go Programming Language](https://golang.org/doc/install)
 
+### Polymer dependencies.
+[Node.JS](https://nodejs.org/en/download/)
+
 ### Remove old Polymer, install new Polymer.
 [Polymer 3.0 Tools Update](https://www.polymer-project.org/blog/2018-04-12-polymer-3-tools-update.html)
 ```
